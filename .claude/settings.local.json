@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /Users/justenstirling/code/dishwhere-site/public && sips -g pixelWidth -g pixelHeight /Users/justenstirling/code/dishwhere-site/public/logo_cropped.png)"
+    ]
+  }
+}
