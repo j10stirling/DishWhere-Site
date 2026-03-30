@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { DM_Sans, Philosopher } from 'next/font/google'
+import GoogleAnalytics from '@/components/GoogleAnalytics'
 import './globals.css'
 
 const dmSans = DM_Sans({
@@ -65,6 +66,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body className="font-sans antialiased bg-[#f9f6f2] text-gray-900">
+        <GoogleAnalytics />
         {children}
       </body>
     </html>
